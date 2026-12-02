@@ -13,4 +13,3 @@ build/
 uv.lock
 .gitignore
 node_modules
-config.bat

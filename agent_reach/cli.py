@@ -9,7 +9,6 @@ Usage:
     agent-reach setup
 """
 
-import utils.session
 import argparse
 import json
 import os
@@ -2340,7 +2339,6 @@ def _cmd_watch():
     from agent_reach.config import Config
     from agent_reach.doctor import check_all
 
-import utils.transport
     config = Config(read_only=True)
     issues = []
 
